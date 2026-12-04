@@ -1,0 +1,13 @@
+Package: sigaltEcon
+Type: Package
+Title: Monte Carlo models of nature-based revenue and its exposure to habitat change
+Version: 0.1.0
+Authors@R: person("Eduardo Juventino", "Ramírez Chávez", role = c("aut", "cre"),
+                  email = "sigaltsig@gmail.com")
+Description: Declare parameters as probability distributions and revenue as formulas in a YAML file, then add exposure scenarios that apply a demand response (proportional, threshold, none, or custom formulas such as caps or shorter seasons) to a change in habitat. Outputs quantiles and a global sensitivity ranking. Exposure is a sensitivity index, not a loss forecast.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1)
+Imports: yaml, utils, stats, graphics, grDevices, tools
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
